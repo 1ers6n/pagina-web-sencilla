@@ -1,0 +1,88 @@
+h1{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+h2{
+    
+    font-weight: bold ;
+    font-size: 14px;
+
+
+}
+body{
+    text-align: center;
+    background-color: rgb(28, 26, 136);
+
+}
+.agrupar{
+   width: 960px;
+   margin: 15px auto;
+   border: 1px solid black;
+   background-color: white;
+}
+.header{
+
+    background-color: #000000;
+    border: 1px solid #9999;
+    padding: 10px;
+    color: white;
+}
+.header h1{
+
+    text-align: left;
+}
+.menu{
+    text-align: left;
+    background-color: rgb(71, 70, 70);
+    border: 1px solid #3b0e0e99;
+    padding: 3px 10px;
+}
+.menu li{
+    list-style: none;
+    padding: 5px;
+    font: bold 14px verdana;
+    display: inline-block; 
+}
+time{
+    background-color: #9999;
+}
+
+article{
+    border: 1px solid #3b0e0e99;
+    padding: 20px;
+    background-color: rgb(192, 192, 88);
+    margin-bottom: 10px;
+}
+article footer{
+
+    text-align: right;
+    margin-top: 20px;
+}
+
+.principal{
+    margin: 20px;
+    width: 600px;
+    float: left;
+}
+.relacionado{
+
+    width: 32%;
+    float: left;
+    margin: 20px 0;
+}
+.relacionado blockquote{
+
+    border: 1px solid black;
+    padding: 30px;
+    background-color: rgb(114, 111, 111);
+}
+
+.pie {
+    clear: both;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+
+}
